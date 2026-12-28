@@ -1,0 +1,141 @@
+@charset "UTF-8";
+
+body{
+    background-image: linear-gradient(to right,#4348da ,#0007FF 50%);
+}
+
+header{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header h1, header h2{
+    text-align: center;
+    margin: 40px 150px 50px;
+    box-shadow: 5px 7px 8px rgba(0, 0, 0, 0.637);
+    font-size: 30px;
+    background-color: #2f36b9;
+    color: white;
+    border-radius: 20px;
+}
+
+header h2{
+    font-size: 2u0px;
+    margin: 30px 250px ;
+    border: 3px dashed rgb(9, 42, 92);
+}
+
+header p{
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+    text-shadow: 5px 2px 8px rgba(0, 0, 0, 0.74);
+}
+
+abbr{
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+}
+
+a{
+    color: #24c0db;
+    text-decoration: none;
+}
+
+div{
+    display: block;
+    font-size: 70px;
+    color: white;
+    text-align: center;
+    background-image: linear-gradient(#25D366, #405DE6, #000000 , #ff0000);
+    border: 5px solid #3D4099;
+    width: 150px;
+    height: 150px;
+    padding: 10px 10px 10px 10px;
+    margin: auto;
+    border-radius: 50%;
+}
+
+main{
+    margin: 120px 20px;
+}
+
+main h2{
+    display: block;
+    background-color: #060a7af6;
+    color: white;
+    font-size: 30px;
+    padding: 5px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    box-shadow: 5px 7px 8px rgba(0, 0, 0, 0.664);
+    text-align: center;
+    border-radius: 20px;
+}
+
+main p{
+    display: block;
+    background-color: #060a7af6;
+    color: white;
+    font-size: 17px;
+    text-indent: 15px;
+    padding: 5px;
+    box-shadow: 5px 7px 8px rgba(0, 0, 0, 0.664);
+    margin: 15px 20px;
+    border-radius: 10px;
+}
+
+nav{
+    margin-right: 70%;
+}
+
+nav a{
+    color: rgb(4, 50, 119);
+    text-decoration: solid;
+}
+
+#introdução h2{
+    margin-right: 75%;
+}
+
+#info h2{
+    margin-right: 65%;
+}
+
+#links h2{
+    margin-right: 50%;
+    font-size: 25px;
+}
+
+#whats {
+  background-image: linear-gradient(to right, #25D366, #25D366);
+}
+
+#insta {
+  background-image: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+#yt {
+  background-image: linear-gradient(to right, #FF0000, #FF0000);
+}
+
+#face {
+  background-image: linear-gradient(to right, #1877F2, #1877F2);
+}
+
+
+footer{
+    display: inline-block;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #03076e;
+    padding: 5px;
+    margin: auto;
+    margin-left: 80%;
+}
+
+footer p{
+    margin: 0px;
+}
+

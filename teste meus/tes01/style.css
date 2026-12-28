@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgba(0, 255, 255, 0.13);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    background-color: rgb(214, 11, 11);
+    text-align: center;
+    font-size: 34px;
+    margin: 30px 10px 30px 10px;
+}
+
+h2{
+    color: rgb(38, 70, 59);
+}
+
+div{
+    background-color: aqua;
+    text-align: center;
+    border: 5px solid darkblue;
+    padding: 10px 10px 10px 10px;
+    margin: 10px 10px 30px 10px;
+}
+
+div:hover{
+    background-color: red;
+}
+
+.multicolors{
+    display: inline-block;
+    background-color: white;
+    height: 100px;
+    width: 100px;
+    margin: 10px auto 10px auto;
+}
+
+#verde:hover{
+    background-color: green;
+}
+
+#amarelo:hover{
+    background-color: yellow;
+}
+
+#vermelho:hover{
+    background-color: red;
+}

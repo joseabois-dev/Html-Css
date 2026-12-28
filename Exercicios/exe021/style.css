@@ -1,0 +1,48 @@
+@charset "UTF-8";
+
+h1{
+    background-color: aquamarine;
+    height: 300px;
+    width: 300px;
+
+    /* Ordem do border
+
+    border-width: 10px;
+    border-style: solid;
+    border-color: blue; */
+
+    border: 10px solid blue;
+
+    /* Ordem do Padding
+    
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px; 
+    */
+
+    padding: 10px 10px 10px 10px;
+
+    /* Ordem do Margin
+    
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 10px;
+    margin-right: 10px;*/
+
+    margin: 10px auto 10px auto;
+
+    /*Ordem do outline
+    
+    outline-width: 10px;
+    outline-style: dashed;
+    outline-color: darkred;*/
+
+    outline: 10px dashed darkred;
+}
+
+a{
+    border-width: 10px;
+    border-style: solid;
+    border-color: red;
+}
